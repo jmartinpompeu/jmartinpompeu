@@ -139,69 +139,41 @@
 
     <textarea id="code">#include <stdio.h>
 
-#include <stdio.h>
-#include <windows.h>
+      
 
-int main () {
+      #include <stdio.h>
+      #include <windows.h>
 
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
+      int main() {
+          SetConsoleOutputCP(CP_UTF8);
+          SetConsoleCP(CP_UTF8);
 
-    //Datos
+          double massa = 1000;
+          double gravetat = 9.81;
+          double pondis = 1;
 
-    double h = 10;
-    double Fpes = 400;
-    double t_huma = 40;
-    double t_maquina = 10;
-    double P_huma = 0;
-    double P_maquina = 0;
-    double W = 0;
-    double V_huma = 0;
-    double V_maquina = 0;
+          double Newtons, Kilopondis;
 
-    //Enunciado
+          printf("\n");
 
-    printf("\n");
-    printf("==================== Exercici a2.1 ====================\n\n");
-    printf("Una persona eleva un pes de 400 N a 10 m d’altura en 40 s i un motor eleva el mateix pes a la mateixa altura en 10 s. Calcula la potència de cadascun. Calcula la velocitat en (km/h) de pujada de l’objecte a cada cas.\n\n");
+          printf("======================================================================================================\n");
+          printf("Exercici 4.1\n\n");
 
-    //Calcul de W (W= F·h)
+          printf("Calcula el pes en N i en Kp d’un cos de massa 1000 kg que aixeca una grua.\n");
 
-    W = Fpes * h;
+          /* a) Pes en Newtons, en N */
+          Newtons = massa * gravetat;
 
-    //Calcul de P (P= W/t)
+          /* b) Pes en Kilopondis, en Kp */
+          Kilopondis = pondis * massa;
 
-    P_huma = W / t_huma;
-    P_maquina = W / t_maquina;
+          printf("a) Pes en Newtons: %.2f N\n", Newtons);
+          printf("b) Pes en Kilopondis: %.2f Kp\n", Kilopondis);
 
-    //Calcul de V (m/s)
+          printf("======================================================================================================\n");
 
-    V_huma = h / t_huma;
-    V_maquina = h / t_maquina;
-
-    //Pasar la V de m/s a Km/h
-
-    V_huma = V_huma * 3.6;
-    V_maquina = V_maquina * 3.6;
-
-    
-
-     //MOSTRAR RESULTATS
-
-    printf("==================== RESULTATS ====================\n");
-    printf("Treball total realitzat (W): %.2f J\n\n", W);
-    
-    printf("CÀLCULS PER A LA PERSONA:\n");
-    printf("- Potència de l'humà: %.2f W\n", P_huma);
-    printf("- Velocitat de l'humà: %.2f km/h\n\n", V_huma);
-    
-    printf("CÀLCULS PER AL MOTOR:\n");
-    printf("- Potència del motor: %.2f W\n", P_maquina);
-    printf("- Velocitat del motor: %.2f km/h\n", V_maquina);
-    printf("===================================================\n");
-
-    return 0;
-}
+          return 0;
+      }
      
 </textarea>
 
