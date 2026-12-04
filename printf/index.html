@@ -140,40 +140,34 @@
     <textarea id="code">#include <stdio.h>
 
       
+#include <stdio.h>
 
-      #include <stdio.h>
-      #include <windows.h>
+int main() {
+    double massa = 1000;
+    double gravetat = 9.81;
+    double pondis = 1;
 
-      int main() {
-          SetConsoleOutputCP(CP_UTF8);
-          SetConsoleCP(CP_UTF8);
+    double Newtons, Kilopondis;
 
-          double massa = 1000;
-          double gravetat = 9.81;
-          double pondis = 1;
+    printf("\n");
+    printf("======================================================================================================\n");
+    printf("Exercici 4.1\n\n");
 
-          double Newtons, Kilopondis;
+    printf("Calcula el pes en N i en Kp d'un cos de massa 1000 kg que aixeca una grua.\n");
 
-          printf("\n");
+    /* a) Pes en Newtons, en N */
+    Newtons = massa * gravetat;
 
-          printf("======================================================================================================\n");
-          printf("Exercici 4.1\n\n");
+    /* b) Pes en Kilopondis, en Kp */
+    Kilopondis = pondis * massa;
 
-          printf("Calcula el pes en N i en Kp d’un cos de massa 1000 kg que aixeca una grua.\n");
+    printf("a) Pes en Newtons: %.2f N\n", Newtons);
+    printf("b) Pes en Kilopondis: %.2f Kp\n", Kilopondis);
 
-          /* a) Pes en Newtons, en N */
-          Newtons = massa * gravetat;
+    printf("======================================================================================================\n");
 
-          /* b) Pes en Kilopondis, en Kp */
-          Kilopondis = pondis * massa;
-
-          printf("a) Pes en Newtons: %.2f N\n", Newtons);
-          printf("b) Pes en Kilopondis: %.2f Kp\n", Kilopondis);
-
-          printf("======================================================================================================\n");
-
-          return 0;
-      }
+    return 0;
+}
      
 </textarea>
 
